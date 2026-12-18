@@ -4,7 +4,7 @@
 ## 6. Implementation of string manipulation.
 # Ex.No:11
   Formulate a C program to convert a given decimal number into its binary equivalent and display it.
-# Date : 
+# Date : 05/11/2026
 # Aim:
 To formulate a C program to convert a decimal number into its binary equivalent and display it.
 # Algorithm:
@@ -28,7 +28,11 @@ To formulate a C program to convert a decimal number into its binary equivalent 
 ### Step 8: 
    Stop
 # Program:
+<img width="966" height="672" alt="WhatsApp Image 2026-12-14 at 08 32 53" src="https://github.com/user-attachments/assets/66df4be6-cb98-4e56-919c-10be1dd50637" />
+
 # Output:
+<img width="427" height="217" alt="WhatsApp Image 2026-12-14 at 08 32 53 (1)" src="https://github.com/user-attachments/assets/026233bf-d897-46a4-9eb1-796822458baa" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -37,7 +41,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-3- Module 3 - FoC
 # Ex.No:12
   Develop a C program to read a matrix and find its saddle point. A saddle point is an element that is the minimum in its row and also the maximum in its column. If such an element exists, display its position and value.
-# Date : 
+# Date : 05/11/2026
 # Aim:
   To develop a C program that inputs a matrix, checks each row for its minimum element, verifies whether that element is also the maximum in its corresponding column, and displays the saddle point and its position if it exists.
 # Algorithm:
@@ -67,7 +71,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 9: 
   Stop
 # Program:
+<img width="886" height="842" alt="WhatsApp Image 2026-12-14 at 08 36 05" src="https://github.com/user-attachments/assets/35b83f25-87d9-4e45-9479-28537648b797" />
+
 # Output:
+<img width="293" height="240" alt="WhatsApp Image 2026-12-14 at 08 36 05 (1)" src="https://github.com/user-attachments/assets/3dc8426a-7aee-49a8-8a7b-2c89e14eabcd" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -76,7 +84,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-3- Module 3 - FoC
 # Ex.No:13
   Formulate a C program to reverse a string entered by the user and display the reversed string.
-# Date : 
+# Date : 05/11/2026
 # Aim:
   To formulate a C program that reads a string from the user, reverses it, and prints the reversed string.
 # Algorithm:
@@ -101,7 +109,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10: 
   Stop
 # Program:
+<img width="515" height="642" alt="WhatsApp Image 2026-12-14 at 08 36 56" src="https://github.com/user-attachments/assets/7c8866a7-3d0a-4a90-9056-bacfada71f88" />
+
 # Output:
+<img width="338" height="137" alt="WhatsApp Image 2026-12-14 at 08 36 56 (1)" src="https://github.com/user-attachments/assets/c3a060d3-1463-4a4b-8cf2-d3def57b03c7" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -109,7 +121,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-3- Module 3 - FoC
 # Ex.No:14
   Formulate a C program to count the frequency of each character in a given string and display the count of every character.
-# Date : 
+# Date : 05/11/2026
 # Aim:
   To formulate a C program that accepts a string from the user and calculates the frequency of each character in the string.
 # Algorithm:
@@ -135,7 +147,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:
   Stop
 # Program:
+<img width="411" height="417" alt="WhatsApp Image 2026-12-14 at 08 37 33" src="https://github.com/user-attachments/assets/6edfe660-9dd0-4599-9282-84df4f28958b" />
+
 # Output:
+<img width="170" height="130" alt="WhatsApp Image 2026-12-14 at 08 37 33 (1)" src="https://github.com/user-attachments/assets/61d466ce-20bd-474f-b9fe-debead01ad57" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -144,7 +160,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-3- Module 3 - FoC
 # Ex.No:15
   Formulate a C program to remove duplicate words from a given string and display the string with only unique words.
-# Date : 
+# Date : 05/11/2026
 # Aim:
   To formulate a C program to remove duplicate words from a given string and display the string with only unique words.
 # Algorithm:
@@ -169,7 +185,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8: 
   Stop
 # Program:
+<img width="547" height="823" alt="WhatsApp Image 2026-12-14 at 08 39 32" src="https://github.com/user-attachments/assets/a0a53a0c-0dd8-45e9-b6f9-48f7ab87c2f0" />
+
 # Output:
+<img width="406" height="120" alt="WhatsApp Image 2026-12-14 at 08 39 32 (1)" src="https://github.com/user-attachments/assets/3f80db39-e7e3-42b7-9762-d9b0ffa05d1a" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
